@@ -21,8 +21,8 @@ Run the SQL scripts located in `server/src/db/` to initialize:
 1. Navigate to the `server/` directory and run `npm install`.
 2. Create/modify the `.env` file referencing your Oracle credentials. Example:
    ```env
-   ORACLE_USER=Dhruv
-   ORACLE_PASSWORD=pass123
+   ORACLE_USER=
+   ORACLE_PASSWORD=
    ORACLE_CONNECTION_STRING=localhost:1521/XEPDB1
    ```
 
