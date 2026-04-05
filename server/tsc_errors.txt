@@ -1,0 +1,4 @@
+src/db/connection.ts(6,22): error TS7016: Could not find a declaration file for module 'oracledb'. 'C:/Users/Asus/Desktop/DBS Project/server/node_modules/oracledb/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/oracledb` if it exists or add a new declaration (.d.ts) file containing `declare module 'oracledb';`
+src/routes/students.ts(8,22): error TS7016: Could not find a declaration file for module 'oracledb'. 'C:/Users/Asus/Desktop/DBS Project/server/node_modules/oracledb/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/oracledb` if it exists or add a new declaration (.d.ts) file containing `declare module 'oracledb';`

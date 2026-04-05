@@ -1,0 +1,24 @@
+CREATE OR REPLACE VIEW V_STUDENT_DASHBOARD AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_TOPIC_PERFORMANCE_SUMMARY AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_QUESTION_ANALYTICS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_MOVING_AVERAGE_SESSIONS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+

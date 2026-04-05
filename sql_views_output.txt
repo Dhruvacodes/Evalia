@@ -1,0 +1,37 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Fri Apr 3 21:37:27 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Last Successful login time: Fri Apr 03 2026 21:34:24 +05:30
+
+Connected to:
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+
+CREATE OR REPLACE VIEW V_STUDENT_DASHBOARD AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_TOPIC_PERFORMANCE_SUMMARY AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_QUESTION_ANALYTICS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_MOVING_AVERAGE_SESSIONS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+SQL> 

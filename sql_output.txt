@@ -1,0 +1,272 @@
+
+SQL*Plus: Release 21.0.0.0.0 - Production on Fri Apr 3 21:34:24 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle.  All rights reserved.
+
+Last Successful login time: Fri Apr 03 2026 21:33:27 +05:30
+
+Connected to:
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+
+CREATE SEQUENCE SEQ_BRANCH	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_ACADEMIC_YEAR START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_ADMIN	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_STUDENT	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_SUBJECT	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_TOPIC	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_QUESTION	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_SESSION	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_ATTEMPT_LOG  START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_PERF_METRICS START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE SEQUENCE SEQ_DAILY_LOG	 START WITH 1 INCREMENT BY 1 CACHE 20
+                *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE BRANCH (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE ACADEMIC_YEAR (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE ADMIN (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE STUDENT (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE SUBJECT (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE TOPIC (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE QUESTION_BANK (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE PRACTICE_SESSION (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE ATTEMPT_LOG (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE PERFORMANCE_METRICS (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE TABLE DAILY_ATTEMPT_LOG (
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_STUDENT_BRANCH       ON STUDENT(branch_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_STUDENT_YEAR	      ON STUDENT(year_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_SUBJECT_BRANCH_YEAR  ON SUBJECT(branch_id, year_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_TOPIC_SUBJECT	      ON TOPIC(subject_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_QUESTION_TOPIC       ON QUESTION_BANK(topic_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_QUESTION_DIFFICULTY  ON QUESTION_BANK(topic_id, difficulty_level)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_SESSION_STUDENT      ON PRACTICE_SESSION(student_id, session_date)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_ATTEMPT_SESSION      ON ATTEMPT_LOG(session_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_ATTEMPT_STUDENT_Q    ON ATTEMPT_LOG(student_id, question_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_PERF_STUDENT	      ON PERFORMANCE_METRICS(student_id)
+             *
+ERROR at line 1:
+ORA-00955: name is already used by an existing object
+
+
+CREATE INDEX IDX_DAILY_STUDENT_DATE   ON DAILY_ATTEMPT_LOG(student_id, attempt_date)
+                                                           *
+ERROR at line 1:
+ORA-01408: such column list already indexed
+
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Trigger created.
+
+
+Procedure created.
+
+
+Procedure created.
+
+CREATE OR REPLACE PROCEDURE SP_GENERATE_LEADERBOARD (
+*
+ERROR at line 1:
+ORA-44201: cursor needs to be reparsed
+
+
+
+Procedure created.
+
+
+Function created.
+
+
+Procedure created.
+
+CREATE OR REPLACE VIEW V_STUDENT_DASHBOARD AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_TOPIC_PERFORMANCE_SUMMARY AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_QUESTION_ANALYTICS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+CREATE OR REPLACE VIEW V_MOVING_AVERAGE_SESSIONS AS
+                       *
+ERROR at line 1:
+ORA-01031: insufficient privileges
+
+
+Disconnected from Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0

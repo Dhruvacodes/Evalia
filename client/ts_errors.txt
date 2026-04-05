@@ -1,0 +1,11 @@
+src/pages/AdminPanel.tsx(6,20): error TS2614: Module '"../services/api"' has no exported member 'useAuthStore'. Did you mean to use 'import useAuthStore from "../services/api"' instead?
+src/pages/AdminPanel.tsx(15,31): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/pages/AdminPanel.tsx(16,30): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/pages/AdminPanel.tsx(19,94): error TS2339: Property 'getOverview' does not exist on type '{ getQuestions: (params?: any) => Promise<AxiosResponse<any, any, {}>>; getQuestionById: (id: number) => Promise<AxiosResponse<any, any, {}>>; ... 13 more ...; getDailyActivity: () => Promise<...>; }'.
+src/pages/AdminPanel.tsx(19,113): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/pages/LeaderboardPage.tsx(6,29): error TS2614: Module '"../services/api"' has no exported member 'useAuthStore'. Did you mean to use 'import useAuthStore from "../services/api"' instead?
+src/pages/LeaderboardPage.tsx(12,32): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/pages/LoginPage.tsx(9,19): error TS2614: Module '"../services/api"' has no exported member 'useAuthStore'. Did you mean to use 'import useAuthStore from "../services/api"' instead?
+src/pages/LoginPage.tsx(22,31): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/pages/RegisterPage.tsx(10,28): error TS2614: Module '"../services/api"' has no exported member 'useAuthStore'. Did you mean to use 'import useAuthStore from "../services/api"' instead?
+src/pages/RegisterPage.tsx(38,31): error TS7006: Parameter 's' implicitly has an 'any' type.
